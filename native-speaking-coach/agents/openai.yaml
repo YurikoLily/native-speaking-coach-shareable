@@ -1,0 +1,6 @@
+interface:
+  display_name: "Native Speaking Coach"
+  short_description: "Practice 1-minute speaking with configurable note sync"
+  default_prompt: "Use $native-speaking-coach to run one full speaking round. Accept my notes link and learner profile if I provide them, choose the right mode, then produce a corrected version, a refined native version, and TSV notes. If I provide a Google Sheets link, save the notes there; otherwise keep a local TSV copy and show the target link."
+policy:
+  allow_implicit_invocation: true

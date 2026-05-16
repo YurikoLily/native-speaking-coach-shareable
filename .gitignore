@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+*.pyc
+.state/
+native-speaking-coach/.state/
+native-speaking-coach/scripts/__pycache__/
